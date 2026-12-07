@@ -4,7 +4,8 @@
  * Plugin Name:     Mai Lists
  * Plugin URI:      https://bizbudding.com/mai-design-pack/
  * Description:     Simple and beautiful icon lists and responsive icon feature grids.
- * Version:         1.2.2
+ * Version:         1.2.3
+ * Requires PHP:    8.1
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -14,7 +15,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 /**
  * Main Mai_Lists_Plugin Class.
@@ -91,7 +92,7 @@ final class Mai_Lists_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_LISTS_VERSION' ) ) {
-			define( 'MAI_LISTS_VERSION', '1.2.2' );
+			define( 'MAI_LISTS_VERSION', '1.2.3' );
 		}
 
 		// Plugin Folder Path.
@@ -156,7 +157,7 @@ final class Mai_Lists_Plugin {
 	 */
 	public function updater() {
 		// Bail if plugin updater is not loaded.
-		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 			return;
 		}
 
