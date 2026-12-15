@@ -16,8 +16,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-lists` prints only the plugin name.
-- `zsh ~/Plugins/.agents/stan-baseline.sh mai-lists check` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 - Smoke: larrybrownsports.test, sportsdataio.test and stadiumnews.test symlink this repo. Plugin active, homepage 200, no new Mai or PUC lines in `debug.log`.
 
