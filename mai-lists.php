@@ -6,6 +6,7 @@
  * Description:     Simple and beautiful icon lists and responsive icon feature grids.
  * Version:         1.2.3
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
